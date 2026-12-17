@@ -1,0 +1,403 @@
+Since you're a **beginner** learning **Core Java (JDK 17)**, here's a roadmap that gradually builds the project from a simple console app to a complete web application.
+
+# Student Result Management System Roadmap
+
+## Phase 1: Planning
+
+### Objective
+
+Create a system that:
+
+* Accepts student details.
+* Calculates total marks.
+* Calculates percentage.
+* Assigns a grade.
+* Displays the result.
+
+---
+
+# Phase 2: Design
+
+## Classes
+
+### 1. Student
+
+Variables:
+
+* Roll No
+* Name
+* Subject1
+* Subject2
+* Subject3
+* Subject4
+* Subject5
+
+Methods:
+
+* acceptDetails()
+* displayDetails()
+
+---
+
+### 2. Result
+
+Variables:
+
+* Total
+* Percentage
+* Grade
+
+Methods:
+
+* calculateTotal()
+* calculatePercentage()
+* calculateGrade()
+
+---
+
+### 3. Main
+
+Responsibilities:
+
+* Create Student object
+* Accept input
+* Calculate result
+* Display output
+
+---
+
+# Phase 3: Algorithm
+
+```text
+START
+
+Create Student Object
+
+↓
+
+Accept Student Details
+
+↓
+
+Accept 5 Subject Marks
+
+↓
+
+Calculate Total
+
+↓
+
+Calculate Percentage
+
+↓
+
+Assign Grade
+
+↓
+
+Display Result
+
+↓
+
+END
+```
+
+---
+
+# Phase 4: Console Version
+
+Use:
+
+* Scanner
+* Classes
+* Objects
+* Methods
+* If-Else
+* Function Overloading
+
+Example output:
+
+```text
+Enter Roll No : 101
+Enter Name : Hardik
+
+Math : 80
+Java : 90
+DBMS : 88
+Python : 76
+English : 85
+
+------------------------
+Student Result
+------------------------
+Total : 419
+Percentage : 83.8%
+Grade : A
+```
+
+---
+
+# Phase 5: Add Function Overloading
+
+Example:
+
+```java
+calculatePercentage(int total)
+
+calculatePercentage(int m1,int m2,int m3)
+
+calculatePercentage(int m1,int m2,int m3,int m4,int m5)
+```
+
+---
+
+# Phase 6: Create HTML Frontend
+
+Pages:
+
+### index.html
+
+Contains
+
+```text
+Roll Number
+
+Student Name
+
+Subject 1
+
+Subject 2
+
+Subject 3
+
+Subject 4
+
+Subject 5
+
+Submit Button
+```
+
+---
+
+# Phase 7: Connect HTML to Java
+
+Options:
+
+### Option 1
+
+Java Servlet (Recommended)
+
+OR
+
+### Option 2
+
+Java HTTP Server (No Tomcat)
+
+---
+
+# Phase 8: Improve UI
+
+Use CSS
+
+Features
+
+* Card layout
+* Blue theme
+* Responsive design
+* Buttons
+* Table for result
+
+---
+
+# Phase 9: Add Validation
+
+Check
+
+* Empty fields
+* Marks between 0–100
+* Name contains only letters
+* Roll number unique (optional)
+
+---
+
+# Phase 10: Store Data
+
+Learn JDBC
+
+Create table
+
+```text
+Student
+
+RollNo
+
+Name
+
+Math
+
+Java
+
+DBMS
+
+Python
+
+English
+
+Total
+
+Percentage
+
+Grade
+```
+
+---
+
+# Phase 11: Display All Students
+
+Create page
+
+```text
+Student List
+
+-----------------------------------
+Roll Name Percentage Grade
+
+101 Hardik 84 A
+
+102 Rahul 76 B
+
+103 Aryan 91 A+
+-----------------------------------
+```
+
+---
+
+# Phase 12: Search Student
+
+Search by
+
+* Roll Number
+* Name
+
+---
+
+# Phase 13: Update Result
+
+Allow editing
+
+* Marks
+* Name
+
+Automatically recalculate percentage.
+
+---
+
+# Phase 14: Delete Student
+
+Delete record by Roll Number.
+
+---
+
+# Phase 15: Add Login
+
+Simple login
+
+Username
+
+Password
+
+↓
+
+Dashboard
+
+---
+
+# Folder Structure
+
+```text
+StudentResultManagement/
+
+│
+
+├── src/
+
+│      Student.java
+
+│      Result.java
+
+│      Main.java
+
+│
+
+├── html/
+
+│      index.html
+
+│      result.html
+
+│
+
+├── css/
+
+│      style.css
+
+│
+
+├── images/
+
+│
+
+├── database/
+
+│      student.sql
+
+│
+
+└── README.md
+```
+
+---
+
+# Concepts Covered
+
+### Core Java
+
+* ✅ Variables
+* ✅ Data Types
+* ✅ Scanner
+* ✅ Operators
+* ✅ If-Else
+* ✅ Loops
+* ✅ Classes
+* ✅ Objects
+* ✅ Constructors (optional)
+* ✅ Methods
+* ✅ Function Overloading
+* ✅ Arrays (optional)
+
+### Web
+
+* ✅ HTML
+* ✅ CSS
+* ✅ Forms
+
+### Database (Later)
+
+* ✅ MySQL
+* ✅ JDBC
+
+---
+
+# Learning Order (Recommended)
+
+1. Learn classes and objects.
+2. Build the console version.
+3. Add function overloading.
+4. Create the HTML form.
+5. Learn how Java receives form data (Servlets or Java HTTP server).
+6. Add CSS for a better UI.
+7. Connect to MySQL with JDBC.
+8. Add search, update, and delete (CRUD).
+9. Package the project and present it.
+
+This roadmap keeps the project manageable while introducing new concepts one step at a time. By the end, you'll have a solid beginner project that demonstrates both Core Java and the basics of Java web development.
